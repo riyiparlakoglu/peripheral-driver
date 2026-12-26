@@ -1,0 +1,456 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: peripheral-driver 0.1.0\n"
+"PO-Revision-Date: 2026-12-25 00:00+0300\n"
+"Last-Translator: peripheral-driver\n"
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Connected"
+msgstr "Bağlı"
+
+msgid "Not connected"
+msgstr "Bağlı değil"
+
+msgid "Some settings are hidden because this account has no permission to access the device."
+msgstr "Bu hesabın cihaza erişim izni olmadığı için bazı ayarlar gösterilmiyor."
+
+msgid "The Bluetooth service is not running."
+msgstr "Bluetooth hizmeti çalışmıyor."
+
+msgid "No Logitech Bluetooth devices found."
+msgstr "Logitech Bluetooth cihazı bulunamadı."
+
+msgid "No problems found."
+msgstr "Sorun bulunmadı."
+
+msgid "Set up your Logitech keyboard and mouse."
+msgstr "Logitech klavye ve farelerini ayarlar."
+
+msgid "list devices, check Bluetooth problems or run the service"
+msgstr "list cihazları listeler, diagnose Bluetooth sorunlarını denetler, service arka plan hizmetini çalıştırır."
+
+msgid "Repair"
+msgstr "Onar"
+
+#, python-brace-format
+msgid "First put the device into pairing mode: hold its pairing button until the light blinks. Once it is found, the saved pairing of “{name}” will be deleted and the device will be paired again."
+msgstr "Önce cihazı eşleme moduna alın: ışık yanıp sönene kadar eşleme düğmesini basılı tutun. Cihaz bulununca “{name}” için kayıtlı eşleme silinecek ve cihaz yeniden eşlenecek."
+
+msgid "Pair this device again?"
+msgstr "Cihaz yeniden eşlensin mi?"
+
+msgid "Delete and Pair Again"
+msgstr "Sil ve Yeniden Eşle"
+
+msgid "These records are not connected and will be deleted. If you own two devices of this model, one of them will have to be paired again."
+msgstr "Bağlı olmayan şu kayıtlar silinecek. Bu modelden iki cihazınız varsa birini yeniden eşlemeniz gerekir."
+
+msgid "Delete old records?"
+msgstr "Eski kayıtlar silinsin mi?"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Settings are hidden because this account has no permission to access the device."
+msgstr "Bu hesabın cihaza erişim izni olmadığı için ayarlar gösterilmiyor."
+
+msgid "This device has no settings that can be changed here."
+msgstr "Bu cihazın buradan değiştirilebilecek bir ayarı yoktur."
+
+msgid "Connect the device to change its settings."
+msgstr "Ayarları değiştirmek için cihazı bağlayın."
+
+msgid "Reading settings…"
+msgstr "Ayarlar okunuyor…"
+
+msgid "The device is not answering. Press a key or move the mouse, then open this page again."
+msgstr "Cihaz yanıt vermiyor. Bir tuşa basın ya da fareyi oynatın, sonra bu sayfayı yeniden açın."
+
+msgid "Keyboard"
+msgstr "Klavye"
+
+msgid "Use F1 to F12 without the Fn key"
+msgstr "F1 ile F12 arasını Fn tuşu olmadan kullan"
+
+msgid "Mouse"
+msgstr "Fare"
+
+msgid "Reverse scroll direction"
+msgstr "Kaydırma yönünü ters çevir"
+
+msgid "Buttons"
+msgstr "Tuşlar"
+
+msgid "Pointer speed (DPI)"
+msgstr "İmleç hızı (DPI)"
+
+msgid "Wheel mode"
+msgstr "Tekerlek modu"
+
+msgid "Free spin"
+msgstr "Serbest dönüş"
+
+msgid "Ratchet"
+msgstr "Kademeli"
+
+msgid "Free spin threshold"
+msgstr "Serbest dönüş eşiği"
+
+msgid "Lower values unlock the wheel sooner. 255 never unlocks it."
+msgstr "Düşük değerlerde tekerlek daha erken serbest kalır. 255 değerinde hiç serbest kalmaz."
+
+msgid "Cannot be changed"
+msgstr "Değiştirilemez"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Command"
+msgstr "Komut"
+
+msgid "Cancel"
+msgstr "Vazgeç"
+
+msgid "This computer has no Bluetooth adapter."
+msgstr "Bu bilgisayarda Bluetooth donanımı yoktur."
+
+msgid "Bluetooth is turned off."
+msgstr "Bluetooth kapalıdır."
+
+msgid "Turn On"
+msgstr "Aç"
+
+msgid "This device is blocked."
+msgstr "Bu cihaz engellenmiştir."
+
+msgid "Unblock"
+msgstr "Engeli Kaldır"
+
+msgid "This device is not paired."
+msgstr "Bu cihaz eşlenmemiştir."
+
+msgid "Pair"
+msgstr "Eşle"
+
+msgid "The pairing was not saved and may be lost after a restart."
+msgstr "Eşleme kalıcı kaydedilmemiş, yeniden başlatınca kaybolabilir."
+
+msgid "The device may not reconnect on its own."
+msgstr "Cihaz kendiliğinden yeniden bağlanmayabilir."
+
+msgid "Allow"
+msgstr "İzin Ver"
+
+msgid "There are old records of this device."
+msgstr "Bu cihazın eski kayıtları duruyor."
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "The device is off, asleep or out of range."
+msgstr "Cihaz kapalı, uykuda ya da kapsama alanı dışındadır."
+
+msgid "Connect"
+msgstr "Bağlan"
+
+msgid "The code was not accepted."
+msgstr "Kod kabul edilmedi."
+
+msgid "Pairing was cancelled."
+msgstr "Eşleme iptal edildi."
+
+msgid "Pairing was rejected."
+msgstr "Eşleme reddedildi."
+
+msgid "The device did not answer in time."
+msgstr "Cihaz zamanında yanıt vermedi."
+
+msgid "The device did not respond. Wake it with a key press. If that does not help, put it into pairing mode and use Add Device."
+msgstr "Cihaz yanıt vermedi. Bir tuşa basarak uyandırın. Bağlanmazsa eşleme moduna alıp Cihaz Ekle düğmesini kullanın."
+
+msgid "The connection failed."
+msgstr "Bağlantı kurulamadı."
+
+msgid "Bluetooth is busy. Try again."
+msgstr "Bluetooth meşgul. Yeniden deneyin."
+
+msgid "The device disappeared. Put it into pairing mode again."
+msgstr "Cihaz kayboldu. Cihazı yeniden eşleme moduna alın."
+
+msgid "The device was not found. Check that it is in pairing mode."
+msgstr "Cihaz bulunamadı. Eşleme modunda olduğunu denetleyin."
+
+msgid "The operation failed."
+msgstr "İşlem başarısız oldu."
+
+msgid "Left button"
+msgstr "Sol düğme"
+
+msgid "Right button"
+msgstr "Sağ düğme"
+
+msgid "Middle button"
+msgstr "Orta düğme"
+
+msgid "Back button"
+msgstr "Geri düğmesi"
+
+msgid "Forward button"
+msgstr "İleri düğmesi"
+
+msgid "Thumb button"
+msgstr "Başparmak düğmesi"
+
+msgid "Wheel mode button"
+msgstr "Tekerlek modu düğmesi"
+
+msgid "Brightness down key"
+msgstr "Parlaklık azaltma tuşu"
+
+msgid "Brightness up key"
+msgstr "Parlaklık artırma tuşu"
+
+msgid "Device 1 key"
+msgstr "1. cihaz tuşu"
+
+msgid "Device 2 key"
+msgstr "2. cihaz tuşu"
+
+msgid "Device 3 key"
+msgstr "3. cihaz tuşu"
+
+msgid "Previous track key"
+msgstr "Önceki parça tuşu"
+
+msgid "Play or pause key"
+msgstr "Oynat ya da duraklat tuşu"
+
+msgid "Next track key"
+msgstr "Sonraki parça tuşu"
+
+msgid "Mute key"
+msgstr "Sessize alma tuşu"
+
+msgid "Volume down key"
+msgstr "Ses kısma tuşu"
+
+msgid "Volume up key"
+msgstr "Ses açma tuşu"
+
+#, python-brace-format
+#, python-brace-format
+msgid "Battery {percent}%, charging"
+msgstr "Pil %{percent}, şarj oluyor"
+
+#, python-brace-format
+msgid "Battery {percent}%"
+msgstr "Pil %{percent}"
+
+msgid "Add Device"
+msgstr "Cihaz Ekle"
+
+msgid "Nearby Devices"
+msgstr "Yakındaki Cihazlar"
+
+msgid "Put your keyboard or mouse into pairing mode."
+msgstr "Klavyenizi ya da farenizi eşleme moduna alın."
+
+msgid "Codes Match"
+msgstr "Kodlar Aynı"
+
+msgid "They Differ"
+msgstr "Kodlar Farklı"
+
+msgid "Search Again"
+msgstr "Yeniden Ara"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Deleting the old pairing…"
+msgstr "Eski eşleme siliniyor…"
+
+#, python-brace-format
+msgid "Looking for “{name}”…"
+msgstr "“{name}” aranıyor…"
+
+msgid "Keep the device in pairing mode."
+msgstr "Cihazı eşleme modunda tutun."
+
+#, python-brace-format
+msgid "Pair Again"
+msgstr "Yeniden Eşle"
+
+msgid "“{name}” is already paired but not connected. The saved pairing will be deleted and a new one will be made."
+msgstr "“{name}” zaten eşli ama bağlı değil. Kayıtlı eşleme silinecek ve yenisi yapılacak."
+
+msgid "Pairing with “{name}”…"
+msgstr "“{name}” ile eşleniyor…"
+
+msgid "Check that the device shows this code."
+msgstr "Cihazda bu kodun göründüğünü denetleyin."
+
+#, python-brace-format
+msgid "Characters typed: {count}"
+msgstr "Yazılan karakter sayısı: {count}"
+
+msgid "Type this code on the keyboard, then press Enter."
+msgstr "Bu kodu klavyede yazın, sonra Enter tuşuna basın."
+
+msgid "Pairing…"
+msgstr "Eşleniyor…"
+
+msgid "The device is paired and connected."
+msgstr "Cihaz eşlendi ve bağlandı."
+
+msgid "Devices"
+msgstr "Cihazlar"
+
+msgid "Settings are not applied because the background service is not running."
+msgstr "Arka plan hizmeti çalışmadığı için ayarlar uygulanmıyor."
+
+msgid "Start"
+msgstr "Başlat"
+
+msgid "The settings could not be saved."
+msgstr "Ayarlar kaydedilemedi."
+
+msgid "The service could not be started."
+msgstr "Hizmet başlatılamadı."
+
+msgid "The settings file cannot be read, so changes are not saved."
+msgstr "Ayar dosyası okunamadığı için değişiklikler kaydedilmiyor."
+
+msgid "No devices found. Use Add Device to pair one."
+msgstr "Cihaz bulunamadı. Eşlemek için Cihaz Ekle düğmesini kullanın."
+
+msgid "Editing"
+msgstr "Düzenleme"
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Paste"
+msgstr "Yapıştır"
+
+msgid "Cut"
+msgstr "Kes"
+
+msgid "Undo"
+msgstr "Geri al"
+
+msgid "Redo"
+msgstr "Yinele"
+
+msgid "Select all"
+msgstr "Tümünü seç"
+
+msgid "Windows"
+msgstr "Pencereler"
+
+msgid "Show all windows"
+msgstr "Bütün pencereleri göster"
+
+msgid "Show the desktop"
+msgstr "Masaüstünü göster"
+
+msgid "Switch to the last application"
+msgstr "Son uygulamaya geç"
+
+msgid "Close the window"
+msgstr "Pencereyi kapat"
+
+msgid "Previous workspace"
+msgstr "Önceki çalışma alanı"
+
+msgid "Next workspace"
+msgstr "Sonraki çalışma alanı"
+
+msgid "Take a screenshot"
+msgstr "Ekran görüntüsü al"
+
+msgid "Lock the screen"
+msgstr "Ekranı kilitle"
+
+msgid "Browser"
+msgstr "Tarayıcı"
+
+msgid "Back"
+msgstr "Geri"
+
+msgid "Forward"
+msgstr "İleri"
+
+msgid "New tab"
+msgstr "Yeni sekme"
+
+msgid "Close the tab"
+msgstr "Sekmeyi kapat"
+
+msgid "Reopen the closed tab"
+msgstr "Kapatılan sekmeyi geri aç"
+
+msgid "Reload"
+msgstr "Sayfayı yenile"
+
+msgid "Sound and media"
+msgstr "Ses ve medya"
+
+msgid "Volume up"
+msgstr "Sesi aç"
+
+msgid "Volume down"
+msgstr "Sesi kıs"
+
+msgid "Mute"
+msgstr "Sesi kapat"
+
+msgid "Mute the microphone"
+msgstr "Mikrofonu kapat"
+
+msgid "Play or pause"
+msgstr "Oynat ya da duraklat"
+
+msgid "Next track"
+msgstr "Sonraki parça"
+
+msgid "Previous track"
+msgstr "Önceki parça"
+
+msgid "Open {name}"
+msgstr "{name} uygulamasını aç"
+
+msgid "Open an application"
+msgstr "Uygulama aç"
+
+msgid "Other shortcut"
+msgstr "Başka kısayol"
+
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+msgid "Run a command"
+msgstr "Komut çalıştır"
+
+msgid "Search applications"
+msgstr "Uygulama ara"
+
+msgid "Press the shortcut you want, or Esc to go back."
+msgstr "İstediğiniz kısayola basın. Geri dönmek için Esc tuşuna basın."
+
+msgid "This key cannot be used. Press another one."
+msgstr "Bu tuş kullanılamaz. Başka bir tuşa basın."
+
+msgid "Other keys"
+msgstr "Diğer tuşlar"
+
+msgid "{key} key"
+msgstr "{key} tuşu"
+
+msgid "Key {number}"
+msgstr "{number} numaralı tuş"

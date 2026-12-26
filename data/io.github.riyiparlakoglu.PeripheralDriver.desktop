@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Peripheral Driver
+Comment=Pair and set up your Logitech keyboard and mouse
+Comment[tr]=Logitech klavye ve fareleri eşleyin ve ayarlayın
+Exec=peripheral-driver
+Icon=io.github.riyiparlakoglu.PeripheralDriver
+Categories=Settings;HardwareSettings;GTK;
+Keywords=keyboard;mouse;bluetooth;logitech;klavye;fare;
+StartupNotify=true

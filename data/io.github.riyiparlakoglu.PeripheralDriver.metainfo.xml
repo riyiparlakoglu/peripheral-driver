@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.riyiparlakoglu.PeripheralDriver</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Peripheral Driver</name>
+  <summary>Pair and set up your Logitech keyboard and mouse</summary>
+  <description>
+    <p>Peripheral Driver pairs Bluetooth keyboards, removes leftover pairings and says why a keyboard does not connect. It also changes button actions, function keys and pointer speed.</p>
+  </description>
+  <launchable type="desktop-id">io.github.riyiparlakoglu.PeripheralDriver.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+</component>

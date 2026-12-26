@@ -1,0 +1,14 @@
+[Unit]
+Description=Apply settings to your Logitech keyboard and mouse
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/peripheral-driver service
+Restart=on-failure
+RestartSec=5
+# Programs started by button actions must survive a service restart.
+KillMode=process
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,7 @@
+# Must sort before 73-seat-late.rules, which turns the uaccess tag into an ACL.
+# Logi Bolt receiver
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="046d", ATTRS{idProduct}=="c548", TAG+="uaccess"
+# Logitech Bluetooth devices
+SUBSYSTEM=="hidraw", KERNELS=="0005:046D:*", TAG+="uaccess"
+# Virtual keyboard for button actions
+KERNEL=="uinput", SUBSYSTEM=="misc", TAG+="uaccess", OPTIONS+="static_node=uinput"
